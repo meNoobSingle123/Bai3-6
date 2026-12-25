@@ -1,0 +1,24 @@
+# Build output
+target/
+build/
+dist/
+out/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+
+# IDE & NetBeans
+.idea/
+.vscode/
+*.iml
+nbproject/private/
+nbactions.xml
+nb-configuration.xml
+
+# Runtime logs & OS files
+logs/
+*.log
+.DS_Store
+Thumbs.db
