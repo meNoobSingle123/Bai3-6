@@ -31,11 +31,11 @@ public final class ServerConfig {
     public static final int MAX_ROOM_HISTORY = 10;
 
     /**
-     * Timeout đọc socket (ms): mặc định 12 giây (Client tự gửi heartbeat /ping mỗi 4 giây).
-     * Khi Client tắt Wi-Fi/4G/VPN đột ngột (Bước 5), Server sẽ tự phát hiện sau tối đa 12 giây,
-     * đóng socket và xóa khỏi phòng mà không làm gián đoạn các máy khác.
+     * Timeout đọc socket (ms): mặc định 0 (không tự ngắt Client khi đang ngồi im đọc chat,
+     * tránh đá nhầm nếu có máy Windows chưa pull bản có /ping hoặc mạng 4G/Wi-Fi bị trễ).
+     * Khi muốn test timeout ngắn có thể chạy kèm tham số --timeout=12000.
      */
-    public static volatile int CLIENT_SO_TIMEOUT_MS = 12_000;
+    public static volatile int CLIENT_SO_TIMEOUT_MS = 0;
 
     /**
      * Cờ đồng bộ dùng chung theo yêu cầu R2:
